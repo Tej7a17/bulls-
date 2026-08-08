@@ -45,7 +45,7 @@ cd "c:\Users\mugga\Desktop\first\bulls-bears-game"
 ```powershell
 git init
 ```
-
+   
 ### Step 4: Add All Files
 ```powershell
 git add .
